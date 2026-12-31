@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header class="hdr">
+    <label for="m" class="ham">&#9776;</label>
+    <a href="#top" class="logo">shop<span>ease</span></a>
+    <form class="search"><input type="search" placeholder="Search"><button>Go</button></form>
+    <a href="#reg">Account</a>
+    <a href="#grid">Cart (0)</a>
+    <input type="checkbox" id="m">
+    <nav class="sub"><a href="#grid">Deals</a><a href="#spec">Specs</a><a href="#reg">Sign Up</a></nav>
+  </header>
+
+  <section class="hero"><h1>Everyday Deals</h1><a href="#grid" class="btn">Shop Now</a></section>
+
+  <main id="grid" class="grid">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop" alt="Headphones">
+      <h3>Headphones</h3><p><b>₹2,499</b> <del>₹4,999</del></p><a href="#spec" class="btn">Add to Cart</a>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop" alt="Smartwatch">
+      <h3>Smartwatch</h3><p><b>₹1,799</b> <del>₹3,499</del></p><a href="#spec" class="btn">Add to Cart</a>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400&h=300&fit=crop" alt="Keyboard">
+      <h3>Keyboard</h3><p><b>₹3,199</b> <del>₹4,599</del></p><a href="#spec" class="btn">Add to Cart</a>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop" alt="T-Shirt">
+      <h3>T-Shirt</h3><p><b>₹599</b> <del>₹1,199</del></p><a href="#spec" class="btn">Add to Cart</a>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop" alt="Backpack">
+      <h3>Laptop Backpack</h3><p><b>₹1,399</b> <del>₹2,699</del></p><a href="#spec" class="btn">Add to Cart</a>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop" alt="Running Shoes">
+      <h3>Running Shoes</h3><p><b>₹1,999</b> <del>₹3,999</del></p><a href="#spec" class="btn">Add to Cart</a>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=300&fit=crop" alt="Water Bottle">
+      <h3>Thermal Flask 1L</h3><p><b>₹749</b> <del>₹1,299</del></p><a href="#spec" class="btn">Add to Cart</a>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400&h=300&fit=crop" alt="Wireless Mouse">
+      <h3>Wireless Mouse</h3><p><b>₹649</b> <del>₹1,299</del></p><a href="#spec" class="btn">Add to Cart</a>
+    </article>
+  </main>
+
+  <table id="spec" class="tbl">
+    <caption>Featured Specs</caption>
+    <tr><th>Battery</th><td>40 hrs</td></tr>
+    <tr><th>Warranty</th><td>1 Year</td></tr>
+  </table>
+
+  <form id="reg" class="frm">
+    <input type="email" placeholder="Email" required>
+    <input type="tel" pattern="[0-9]{10}" placeholder="10-digit mobile" required>
+    <button class="btn">Register</button>
+  </form>
+
+  <footer class="ftr"><a href="#top">Top</a> · &copy; 2026 ShopEase</footer>
+</body>
+</html>
